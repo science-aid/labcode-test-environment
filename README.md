@@ -4,7 +4,7 @@
 Clone this repository with following command:
 
 ```bash
-git clone git@github.com:fuku-inc/labcode-test-environment.git
+git clone git@github.com:science-aid/labcode-test-environment.git
 ```
 
 ## 2. Clone service repositories
