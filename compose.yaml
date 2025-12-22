@@ -7,6 +7,8 @@ services:
       - ./labcode-sim/storage:/storage
     ports:
       - "8080:8080"
+    env_file:
+      - ./labcode-log-server/.env
     networks:
       - labcode_network
   log_server:
@@ -17,6 +19,8 @@ services:
     volumes:
       - ./labcode-log-server/app:/app
       - ./labcode-log-server/data:/data
+    env_file:
+      - ./labcode-log-server/.env
     command: |
       uvicorn main:app --host 0.0.0.0 --reload
     networks:
